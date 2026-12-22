@@ -424,3 +424,19 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Mobile Forensic Lab - Datos sensibles
+/evidence/
+/case-data/
+/exports/
+/logs/
+
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.pfx
+*.key
+*.pem
+.env
