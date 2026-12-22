@@ -440,3 +440,28 @@ FodyWeavers.xsd
 *.key
 *.pem
 .env
+# MFL - Protección adicional de datos sensibles
+
+*.db-*
+*.db3
+*.db3-*
+*.sqlite-*
+*.sqlite3-*
+
+# Credenciales y certificados privados
+.env.*
+*.p12
+*.snk
+*.kdbx
+
+# Volcados de memoria y registros
+*.dmp
+*.log
+
+# Almacenamiento de trabajo
+**/Evidence/
+**/WorkingCopies/
+**/CaseData/
+**/Database/
+**/Backups/
+**/Reports/
