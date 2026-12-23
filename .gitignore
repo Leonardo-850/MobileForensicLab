@@ -465,3 +465,6 @@ FodyWeavers.xsd
 **/Database/
 **/Backups/
 **/Reports/
+# Claves protegidas de MFL
+*.dpapi
+*.dpapi.*
